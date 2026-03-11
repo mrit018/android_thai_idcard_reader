@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ACS -->
+    <usb-device vendor-id="1839" />
+    <!-- Identive / SCM -->
+    <usb-device vendor-id="1899" />
+    <!-- Feitian -->
+    <usb-device vendor-id="1027" />
+    <!-- Omnikey -->
+    <usb-device vendor-id="1899" />
+    <!-- Generic fallback for many CCID readers may still require custom driver -->
+</resources>
